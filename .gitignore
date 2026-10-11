@@ -1,0 +1,95 @@
+# ==========================================
+# Python & Bytecode
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ==========================================
+# Virtual Environments
+# ==========================================
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# ==========================================
+# IDE & Editor Configuration
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# ==========================================
+# OS Generated Files
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# ==========================================
+# Jupyter Notebooks
+# ==========================================
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# ==========================================
+# Datasets & YOLO Caches
+# ==========================================
+data/
+*.cache
+
+# ==========================================
+# Model Weights & Checkpoints
+# ==========================================
+*.pt
+*.pth
+*.onnx
+*.engine
+*.weights
+*.bin
+*.safetensors
+*.h5
+*.hdf5
+*.pkl
+models/**/weights/
+
+# ==========================================
+# Training Runs, Logs & TensorBoard
+# ==========================================
+runs/
+wandb/
+*.tfevents.*
+events.out.tfevents.*
+
+# ==========================================
+# Large Video Files & Media Outputs
+# ==========================================
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+*.flv
+outputs/videos/
+
+# ==========================================
+# Scratch / Temporary Test Files
+# ==========================================
+scratch/
+tmp/
+temp/
+a.ipynb
+aab.png
+abc.png
+sam.jpg
